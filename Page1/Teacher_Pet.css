@@ -22,16 +22,31 @@ html, body {
 
 #pagep1 {
     color: #ffffff;
+    font-size: 16px;
+    text-align: left;
+    margin-top: 0px;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: #ffffff;
+}
+
+#pagep2 {
+    color: #ffffff;
     font-size: 14px;
     text-align: left;
     margin-top: 0px;
+    text-align: center;
 }
-#page2 {
+#GoogleClassroom {
     width: 80px;
     height: 50px;
     margin: 10px;
     background-color: #437d6e;
-    font-family: Arial, sans-serif;
+    
+    font-family: cursive;
+    font-size: 14px; 
+    text-align: center;
+    color: #ffffff;
 
 
     display: flex;
