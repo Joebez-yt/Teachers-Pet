@@ -1,0 +1,10 @@
+{
+  "name": "Teacher's Pet",
+  "description": "Teachers Pet is a Chrome extension that helps teachers manage their classroom more effectively.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "Page1/Teacher_Pet.html"
+  
+  }
+}
